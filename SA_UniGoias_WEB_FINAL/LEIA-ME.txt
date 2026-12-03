@@ -1,0 +1,12 @@
+SA UniGoiás 4.0 WEB
+
+1. Extraia todo o conteúdo deste ZIP em uma pasta.
+2. Abra o arquivo index.html da pasta principal com um navegador moderno.
+3. Use admin, coord, prof ou manuel. Senha: Demo@2026!
+
+Não precisa instalar Python, executar comandos ou iniciar um servidor.
+A pasta Codigo_Fonte contém a versão modular editável, documentação e testes.
+O armazenamento é local ao navegador; utilize apenas dados fictícios.
+
+Atualizacao visual: painel azul do login simplificado, sem graficos ou textos promocionais.
+Para GitHub Pages, mantenha index.html na raiz do repositorio (ou publique Codigo_Fonte com todos os arquivos juntos).

@@ -1,0 +1,2 @@
+62 verificações de interface concluídas. Nenhum erro JavaScript durante os fluxos. Capturas: 14.
+Navegação de arquivo bloqueada no ambiente; DOM Chromium com storage simulado e PBKDF2 local implementado em JavaScript. Não representa homologação file://.

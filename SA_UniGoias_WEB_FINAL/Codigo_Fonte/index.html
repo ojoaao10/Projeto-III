@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102343"><title>SA UniGoiás | Plataforma Acadêmica Inteligente</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="seed.js" defer></script><script src="storage.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Pular para o conteúdo</a>
+<div id="loginView" class="login-shell">
+  <section class="login-art" aria-label="Identidade do projeto">
+    <div class="login-identity">
+      <div class="brand brand-light login-brand"><span class="mark">SA</span><span><b>UniGoiás</b><small>PLATAFORMA ACADÊMICA</small></span></div>
+      <div class="login-project"><span class="login-accent" aria-hidden="true"></span><h1>SA UniGoiás</h1><p>Plataforma Acadêmica Inteligente</p></div>
+    </div>
+  </section>
+  <main class="login-main" id="loginMain"><div class="login-card"><div class="mobile-brand brand"><span class="mark">SA</span><b>UniGoiás</b></div><div class="login-heading"><span class="eyebrow blue">PORTAL DE ACESSO</span><h2>Bem-vindo(a)!</h2><p>Acesse sua conta para continuar.</p></div>
+  <form id="loginForm"><label for="username">Usuário</label><input id="username" name="username" autocomplete="username" placeholder="Digite seu usuário" required maxlength="60"><label for="password">Senha</label><div class="password-wrap"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required maxlength="128"><button type="button" id="showPassword" class="icon-btn" aria-label="Mostrar senha">Mostrar</button></div><p id="loginError" role="alert" class="error" hidden></p><button class="primary login-submit" type="submit">Entrar na plataforma <span>→</span></button></form>
+  <div class="demo-box"><div class="demo-title"><span class="status-dot"></span> Ambiente demonstrativo</div><p>Selecione um perfil para preencher as credenciais fictícias da base de demonstração.</p><div class="demo-grid"><button class="demo-role" data-demo="admin">Administrador</button><button class="demo-role" data-demo="coord">Coordenador</button><button class="demo-role" data-demo="prof">Professor</button><button class="demo-role" data-demo="manuel">Aluno</button></div><small>Senha comum: Demo@2026! · somente dados fictícios.</small></div>
+  <div class="login-foot">Projeto acadêmico independente · Dados fictícios · Versão 4.0 WEB</div></div></main>
+</div>
+<div id="appView" class="app-shell" hidden>
+  <aside id="sidebar" class="sidebar"><div class="brand brand-light sidebar-brand"><span class="mark">SA</span><span><b>UniGoiás</b><small>ACADEMIC EXPERIENCE</small></span></div><div class="workspace"><div class="workspace-icon">U</div><div><b>Portal acadêmico</b><small>Ambiente local • 4.0 WEB</small></div></div><nav id="nav" aria-label="Navegação principal"></nav><div class="sidebar-footer"><button class="nav-link" data-nav="profile"><span class="nav-icon">⚙</span> Minha conta</button><button class="nav-link" id="logoutBtn"><span class="nav-icon">↪</span> Sair da plataforma</button><div class="version"><span class="status-dot"></span> Modo local <small>v4.0 WEB</small></div></div></aside>
+  <button id="overlay" class="overlay" aria-label="Fechar menu" hidden></button>
+  <div class="main-shell"><header class="topbar"><div class="top-left"><button class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button><div class="breadcrumbs"><span>Portal acadêmico</span><span>›</span><b id="crumb">Visão geral</b></div></div><div class="top-right"><button class="bell icon-btn" data-nav="alerts" aria-label="Ver alertas"><span id="bellIcon"></span><span class="notification" id="alertCount" hidden>0</span></button><div class="top-divider"></div><button class="account-button" data-nav="profile"><span class="avatar" id="avatar">A</span><span class="account-text"><b id="accountName"></b><small id="accountRole"></small></span><span class="account-chevron">⌄</span></button></div></header>
+  <main id="main" tabindex="-1"><div class="page-head"><div><div class="eyebrow blue" id="sectionLabel"></div><h1 id="pageTitle"></h1><p id="pageSubtitle"></p></div><div id="pageActions" class="page-actions"></div></div><div id="content" aria-live="polite"></div></main><footer class="app-footer">SA UniGoiás · Plataforma Acadêmica Inteligente <span>Projeto acadêmico · Armazenamento neste navegador</span></footer></div>
+</div>
+<dialog id="dialog" aria-labelledby="dialogTitle"><form id="modalForm"><div class="dialog-head"><div><span class="eyebrow blue" id="dialogLabel">GESTÃO ACADÊMICA</span><h2 id="dialogTitle"></h2><p id="dialogSubtitle"></p></div><button class="icon-btn close-dialog" type="button" aria-label="Fechar janela">✕</button></div><div id="dialogFields" class="dialog-fields"></div><div id="dialogError" class="error" role="alert" hidden></div><div class="dialog-footer"><button type="button" class="secondary close-dialog">Cancelar</button><button type="submit" class="primary" id="saveBtn">Salvar alterações</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</body></html>

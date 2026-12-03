@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: 01 - demo login, all datasets, weighted mean and frequency
+ok 1 - 01 - demo login, all datasets, weighted mean and frequency
+  ---
+  duration_ms: 89.800567
+  type: 'test'
+  ...
+# Subtest: 02 - invalid credentials
+ok 2 - 02 - invalid credentials
+  ---
+  duration_ms: 1.263414
+  type: 'test'
+  ...
+# Subtest: 03 - valid CPF and repeated digits
+ok 3 - 03 - valid CPF and repeated digits
+  ---
+  duration_ms: 0.296354
+  type: 'test'
+  ...
+# Subtest: 04 - student data isolation and blocked write
+ok 4 - 04 - student data isolation and blocked write
+  ---
+  duration_ms: 86.613891
+  type: 'test'
+  ...
+# Subtest: 05 - teacher restricted offerings
+ok 5 - 05 - teacher restricted offerings
+  ---
+  duration_ms: 80.292334
+  type: 'test'
+  ...
+# Subtest: 06 - coordinator lacks user mutation
+ok 6 - 06 - coordinator lacks user mutation
+  ---
+  duration_ms: 70.883566
+  type: 'test'
+  ...
+# Subtest: 07 - grade correction and zero retained
+ok 7 - 07 - grade correction and zero retained
+  ---
+  duration_ms: 71.48135
+  type: 'test'
+  ...
+# Subtest: 08 - note duplicate
+ok 8 - 08 - note duplicate
+  ---
+  duration_ms: 1.865864
+  type: 'test'
+  ...
+# Subtest: 09 - invalid note and precision
+ok 9 - 09 - invalid note and precision
+  ---
+  duration_ms: 1.830353
+  type: 'test'
+  ...
+# Subtest: 10 - incompatible evaluation
+ok 10 - 10 - incompatible evaluation
+  ---
+  duration_ms: 2.895893
+  type: 'test'
+  ...
+# Subtest: 11 - attendance duplicate
+ok 11 - 11 - attendance duplicate
+  ---
+  duration_ms: 1.241851
+  type: 'test'
+  ...
+# Subtest: 12 - future lesson
+ok 12 - 12 - future lesson
+  ---
+  duration_ms: 0.847378
+  type: 'test'
+  ...
+# Subtest: 13 - attendance correction
+ok 13 - 13 - attendance correction
+  ---
+  duration_ms: 2.666802
+  type: 'test'
+  ...
+# Subtest: 14 - class CRUD and duplicate
+ok 14 - 14 - class CRUD and duplicate
+  ---
+  duration_ms: 84.843212
+  type: 'test'
+  ...
+# Subtest: 15 - protected deletion
+ok 15 - 15 - protected deletion
+  ---
+  duration_ms: 0.793788
+  type: 'test'
+  ...
+# Subtest: 16 - onboarding rollback
+ok 16 - 16 - onboarding rollback
+  ---
+  duration_ms: 74.996972
+  type: 'test'
+  ...
+# Subtest: 17 - onboarding with automatic enrollment
+ok 17 - 17 - onboarding with automatic enrollment
+  ---
+  duration_ms: 69.312724
+  type: 'test'
+  ...
+# Subtest: 18 - missing records distinct from zero
+ok 18 - 18 - missing records distinct from zero
+  ---
+  duration_ms: 1.843897
+  type: 'test'
+  ...
+# Subtest: 19 - offering overlap
+ok 19 - 19 - offering overlap
+  ---
+  duration_ms: 2.6228
+  type: 'test'
+  ...
+# Subtest: 20 - intervention must have result
+ok 20 - 20 - intervention must have result
+  ---
+  duration_ms: 2.187547
+  type: 'test'
+  ...
+# Subtest: 21 - unsafe material URL rejected
+ok 21 - 21 - unsafe material URL rejected
+  ---
+  duration_ms: 2.441763
+  type: 'test'
+  ...
+# Subtest: 22 - thresholds configurable
+ok 22 - 22 - thresholds configurable
+  ---
+  duration_ms: 2.597766
+  type: 'test'
+  ...
+# Subtest: 23 - report filters and CSV
+ok 23 - 23 - report filters and CSV
+  ---
+  duration_ms: 20.717203
+  type: 'test'
+  ...
+# Subtest: 24 - audit before/after
+ok 24 - 24 - audit before/after
+  ---
+  duration_ms: 1.525941
+  type: 'test'
+  ...
+# Subtest: 25 - backup and invalid restore
+ok 25 - 25 - backup and invalid restore
+  ---
+  duration_ms: 6.008143
+  type: 'test'
+  ...
+# Subtest: 26 - restore, reset and previous copy
+ok 26 - 26 - restore, reset and previous copy
+  ---
+  duration_ms: 220.356038
+  type: 'test'
+  ...
+# Subtest: 27 - password change and logout
+ok 27 - 27 - password change and logout
+  ---
+  duration_ms: 301.897326
+  type: 'test'
+  ...
+# Subtest: 28 - portable PBKDF2 matches native crypto and long Unicode key
+ok 28 - 28 - portable PBKDF2 matches native crypto and long Unicode key
+  ---
+  duration_ms: 921.683874
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2210.470205
